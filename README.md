@@ -42,7 +42,7 @@ Cloudflare Workers · D1 · R2 · MongoDB · MySQL · PostgreSQL · Firebase · 
 
 **Tools**
 ```
-Git · GitHub · Docker · Cursor · Claude · GitHub Copilot
+Git · GitHub · Docker · Cursor · Claude Code · GitHub Copilot
 ```
 
 ---
