@@ -2,19 +2,18 @@
 
 # Yathindu Jayawardena
 
-**AI Engineer · Full-Stack Developer · CS with AI Student**
+**AI Engineer · Full-Stack & Mobile Developer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yathindu-jayawardena-0a12a5395/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yathindurandira@gmail.com)
-[![Location](https://img.shields.io/badge/Kadugannawa%2C%20Sri%20Lanka-555?style=flat-square&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
 ---
 
-Second-year Computer Science with AI student at NIBM KIC, also studying Advanced AI & Software Engineering at C-Clarke International Institute of Digital Science. I build practical AI systems — from multimodal cancer classification pipelines to real-time object detection — and full-stack applications that put those systems in front of users.
+Computer Science with AI student (BSc Hons, Coventry University) who builds and ships AI-powered products end to end, with a strong interest in applied research and robotics. I work with LLMs and computer-vision models, build cross-platform Flutter apps, and deploy serverless back ends on Cloudflare Workers.
 
-Currently seeking internship opportunities in AI/ML and Software Engineering.
+Looking for AI/ML, robotics or research-oriented internships.
 
 ---
 
@@ -22,62 +21,50 @@ Currently seeking internship opportunities in AI/ML and Software Engineering.
 
 **Languages**
 ```
-Python · Java · C++ · JavaScript · HTML · CSS
+Python · Dart · JavaScript/TypeScript · C/C++ · SQL
 ```
 
 **AI & Machine Learning**
 ```
-TensorFlow · EfficientNetB0 · XGBoost · YOLOv8 · OpenCV
-Transfer Learning · Multimodal Pipelines · Model Evaluation
+LLM Integration · Prompt Engineering · RAG · LangGraph · Computer Vision · Deep Learning
+TensorFlow · OpenCV · YOLOv8 · XGBoost · scikit-learn · pandas · NumPy · Hugging Face
 ```
 
-**Web & Full-Stack**
+**Frameworks**
 ```
-React · Node.js · Express · Streamlit · Tailwind CSS · Vite
-REST APIs · JWT Authentication
+Flutter · React · Node.js · FastAPI · Streamlit
 ```
 
-**Databases & Cloud**
+**Cloud & Data**
 ```
-MongoDB · MySQL · Firebase · Vercel
+Cloudflare Workers · D1 · R2 · MongoDB · MySQL · PostgreSQL · Firebase · REST APIs
 ```
 
 **Tools**
 ```
-Git · GitHub · Roboflow · Groq API · Fal AI · Arduino · Cursor
+Git · GitHub · Docker · Cursor · Claude · GitHub Copilot
 ```
 
 ---
 
 ## Projects
 
-**[ClearSight Recon](https://github.com/yathindu)** — AI Forensic Composite Sketch Generator
-`React` `Fal AI` `Vercel` `jsPDF`
-> 🏆 Cursor Buildathon 2026 — 1st Place FAL Track · Top 13 Audience Choice (110 teams)
-> Generates photorealistic suspect composites from witness descriptions in under 30 seconds. Multilingual (EN/SI/TA), case-matching engine, PDF police report export.
+**ClearSight Recon** - AI Forensic Composite Sketch Generator
+`React` `Vite` `Fal AI` `jsPDF`
+> 🏆 Cursor Buildathon Colombo 2026: 1st Place, FAL Track · Top 13 Audience Choice (110 teams)
+> Generates photorealistic suspect composites from witness descriptions. Multilingual (EN/SI/TA) with PDF report export, built in 24 hours.
 
-**[AML Detection System](https://github.com/yathindu)** — Multimodal Cancer Classification
-`EfficientNetB0` `XGBoost` `TensorFlow` `Streamlit` `Groq API`
-> Fuses blood smear microscopy images with clinical tabular data for binary AML/Normal classification — 84.21% accuracy. Includes AI chatbot and performance dashboard.
+**AML Cancer Classification** - LLM-Powered AI Detection System
+`TensorFlow` `XGBoost` `Streamlit` `Groq API`
+> Fuses blood smear images with clinical tabular data for AML classification (84.21% accuracy), with an AI chatbot for natural-language interaction.
 
-**[Game HUD Detection](https://github.com/yathindu)** — YOLOv8 Object Detection
-`YOLOv8` `Python` `OpenCV` `Roboflow` `Streamlit`
-> Trained on 659 self-annotated Valorant gameplay frames. 96.75% mAP@50, 92.5% precision across 4 HUD element classes.
+**TwinCorp AI** - Digital-Twin Business Simulator (PromptStorm)
+`Python` `FastAPI` `LangGraph` `RAG`
+> Back-end scaffold: a five-node LangGraph pipeline, a tool-calling Scenario Advisor agent, a RAG retriever and a FastAPI streaming API.
 
-**[File Delivery Robot](https://github.com/yathindu)** — Autonomous IoT System
+**Smart File Delivery Robot** - Autonomous IoT System
 `Arduino` `NodeMCU ESP8266` `Firebase` `C/C++`
-> Dual microcontroller architecture with 5-channel IR line-following, ultrasonic obstacle detection, and real-time Firebase web dashboard control.
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=yathindu&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true&title_color=24292f&icon_color=0969da&text_color=57606a"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yathindu&layout=compact&theme=default&hide_border=true&title_color=24292f&text_color=57606a"/>
-
-</div>
+> Dual-microcontroller robot with IR line-following and ultrasonic obstacle detection, linked in real time to a web dashboard through Firebase.
 
 ---
 
